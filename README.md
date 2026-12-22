@@ -14,8 +14,6 @@
   <a href="mailto:rouvellat.p@icloud.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email">
   </a>
-  <img src="https://img.shields.io/badge/Alternance-12%20mois%20d%C3%A8s%20le%2029%20mars%202027-success?style=for-the-badge" alt="Recherche une alternance de 12 mois dès le 29 mars 2027">
-  <img src="https://img.shields.io/badge/ou%20stage-jusqu'%C3%A0%203%20mois-blue?style=for-the-badge" alt="Ouvert à un stage de 3 mois">
 </p>
 
 ---
@@ -24,9 +22,9 @@
 
 41 ans, 15 ans de cuisine et de pâtisserie derrière moi, une reconversion en comptabilité au passage, et depuis peu, du code, tous les jours.
 
-Je termine ma formation à **Holberton School (Toulouse)** : titre professionnel *Développeur web et web mobile* (RNCP 5), présenté fin mars 2027. Full stack, avec une bonne dose d'IA et d'automatisation. Je code du Python, du TypeScript, du C, et je construis des pipelines multi-agents.
+Je me suis formé au développement full stack à **Holberton School (Toulouse)** en 2026, avec une bonne dose d'IA et d'automatisation. Je code du Python, du TypeScript, du C, et je construis des pipelines multi-agents.
 
-**Je cherche une alternance de 12 mois à partir du 29 mars 2027**, en contrat de professionnalisation, pour enchaîner sur le Bachelor *Full Stack Agentique* (RNCP 6). Je suis aussi disponible pour un **stage jusqu'à 3 mois**, durée à convenir. À Rodez et dans son agglomération, ou en télétravail. Si un dev junior motivé et qui ne lâche rien vous intéresse, on discute.
+Basé à Rodez. Si un de mes projets vous parle, on discute.
 
 ---
 
@@ -65,6 +63,6 @@ Je termine ma formation à **Holberton School (Toulouse)** : titre professionnel
 ---
 
 <p align="center">
-  <em>📩 Ouvert aux opportunités d'alternance de 12 mois dès le 29 mars 2027<br>
+  <em>📩 Pour échanger :<br>
   <a href="https://pierre1200.github.io/">pierre1200.github.io</a> · <a href="mailto:rouvellat.p@icloud.com">rouvellat.p@icloud.com</a></em>
 </p>
